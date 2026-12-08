@@ -1,0 +1,112 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A Little Space</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>a little space.</h1>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#journal">Journal</a>
+            <a href="#resources">Resources</a>
+        </nav>
+
+    </header>
+
+<!-- main HOME -->
+
+    <main id="home">
+
+        <section class="welcome">
+            <p id="today-date"></p>
+            <h2>How are you feeling today?</h2>
+            <p>Take a moment to check in with yourself.</p>
+        </section>
+
+    <div className="min-h-screen w-full bg-white relative">
+
+<!-- the mood chart -->
+
+        <section class="check-in">
+
+<h3>Today's Mood</h3>
+
+            <div class="mood-options">
+
+                <button class="mood" data-mood="oof."></button>
+                <button class="mood" data-mood="Meh..."></button>
+                <button class="mood" data-mood="it's alright"></button>
+                <button class="mood" data-mood="Good"></button>
+                <button class="mood" data-mood="Great!"></button>
+
+            </div>
+
+            <p id="mood-result">Select how you're feeling.</p>
+
+        </section>
+
+
+<!-- entry for tmr! -->
+        
+        <section id="journal" class="journal">
+
+            <h2>Entry for Tomorrow</h2>
+
+            <div id="journal-prompt">
+                What is something you want to write for yourself tomorrow?
+            </div>
+
+            <textarea
+                id="journal-entry"
+                placeholder="Start writing here..."
+            ></textarea>
+
+            <button id="save-entry">Save Entry</button>
+
+            <p id="save-message"></p>
+
+        </section>
+
+
+<!-- funny liners, teehee -->
+
+<section id="resources" class="resources">
+
+            <h2>Random Line</h2>
+
+            <p>
+                Seize the day with a "random" motivation liner.
+            </p>
+
+<section id="sentences" class="sentences">
+   
+    <h2>Random Sentence</h2>
+    <button id="sentence-btn">Show me one</button>
+    <p id="sentence-result"></p>
+
+</section>
+
+
+    </main>
+
+    <footer>
+    
+        <p>Here's a little space, time, and reflection in your day.</p>
+
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
+
+
+ 
